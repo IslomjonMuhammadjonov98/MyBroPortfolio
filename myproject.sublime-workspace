@@ -1,0 +1,966 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"mod",
+				"model"
+			],
+			[
+				"da",
+				"dataProvider"
+			],
+			[
+				"Or",
+				"Orders"
+			],
+			[
+				"Pro",
+				"Product"
+			],
+			[
+				"ret",
+				"return"
+			],
+			[
+				"subr",
+				"substr()"
+			],
+			[
+				"st",
+				"stop"
+			],
+			[
+				"fun",
+				"function"
+			],
+			[
+				"n",
+				"newAccount"
+			],
+			[
+				"pri",
+				"print_r()"
+			],
+			[
+				"ec",
+				"echo\techo \"…\""
+			],
+			[
+				"a",
+				"accountNumber"
+			],
+			[
+				"fu",
+				"fundamentQil"
+			],
+			[
+				"funda",
+				"Fundament"
+			],
+			[
+				"strto",
+				"strtolower()"
+			],
+			[
+				"prin",
+				"print_r()"
+			],
+			[
+				"color",
+				"getColor"
+			],
+			[
+				"ho",
+				"House"
+			],
+			[
+				"cir",
+				"Circle"
+			],
+			[
+				"ca",
+				"calculateArea"
+			],
+			[
+				"stu",
+				"student"
+			],
+			[
+				"Stude",
+				"studentId"
+			],
+			[
+				"wit",
+				"width"
+			],
+			[
+				"rec",
+				"rectHeigt"
+			],
+			[
+				"sq",
+				"sql_req"
+			],
+			[
+				"ech",
+				"echo\techo \"…\""
+			],
+			[
+				"fir",
+				"firstname"
+			],
+			[
+				"c",
+				"count"
+			],
+			[
+				"pr",
+				"print()"
+			],
+			[
+				"firstnam",
+				"firstname"
+			],
+			[
+				"for",
+				"foreach\tforeach …"
+			],
+			[
+				"fi",
+				"firstname"
+			],
+			[
+				"inse",
+				"insert2"
+			],
+			[
+				"exe",
+				"execute"
+			],
+			[
+				"con",
+				"conn"
+			],
+			[
+				"co",
+				"conn"
+			],
+			[
+				"ehc",
+				"echo\techo \"…\""
+			],
+			[
+				"emp",
+				"empty()"
+			],
+			[
+				"ran",
+				"rand()"
+			],
+			[
+				"em",
+				"empty()"
+			],
+			[
+				"iss",
+				"isset()"
+			],
+			[
+				"ah",
+				"aholi_soni"
+			],
+			[
+				"y",
+				"yanablah"
+			],
+			[
+				"p",
+				"phoneNum"
+			],
+			[
+				"en",
+				"engKatta"
+			],
+			[
+				"ma",
+				"maydoni"
+			],
+			[
+				"PHP_",
+				"PHP_INT_MIN"
+			],
+			[
+				"fo",
+				"foreach\tforeach …"
+			],
+			[
+				"e",
+				"echo\techo \"…\""
+			],
+			[
+				"ke",
+				"keyword"
+			],
+			[
+				"i",
+				"if\tif …"
+			],
+			[
+				"poyta",
+				"poytaxt"
+			],
+			[
+				"re",
+				"result"
+			],
+			[
+				"po",
+				"poytaxt"
+			],
+			[
+				"mayd",
+				"maydon"
+			],
+			[
+				"no",
+				"nom"
+			],
+			[
+				"ar",
+				"arrA"
+			],
+			[
+				"arram",
+				"array_merge()"
+			],
+			[
+				"cou",
+				"column"
+			],
+			[
+				"Co",
+				"sumColumn"
+			],
+			[
+				"ust",
+				"ustun2"
+			],
+			[
+				"sa",
+				"satr2"
+			],
+			[
+				"u",
+				"urtaArifm"
+			],
+			[
+				"us",
+				"ustun"
+			],
+			[
+				"lar",
+				"largestRowInd"
+			],
+			[
+				"cel",
+				"cellpadding"
+			],
+			[
+				"ra",
+				"rand()"
+			],
+			[
+				"eco",
+				"echo\techo \"…\""
+			],
+			[
+				"bord",
+				"border-collapse"
+			],
+			[
+				"prr",
+				"print_r()"
+			],
+			[
+				"lo",
+				"lenLot"
+			],
+			[
+				"sub",
+				"substr()"
+			],
+			[
+				"lt",
+				"ltrim()"
+			],
+			[
+				"le",
+				"lenLot"
+			],
+			[
+				"kri",
+				"krillKichik"
+			],
+			[
+				"krillKic",
+				"krillKichik"
+			],
+			[
+				"kr",
+				"krillKatta"
+			],
+			[
+				"t",
+				"text"
+			],
+			[
+				"te",
+				"temp"
+			],
+			[
+				"sw",
+				"switch\tswitch …"
+			],
+			[
+				"ki",
+				"krillKichik"
+			],
+			[
+				"isnu",
+				"is_numeric()"
+			],
+			[
+				"coun",
+				"count()"
+			],
+			[
+				"m",
+				"mName"
+			],
+			[
+				"mat",
+				"match\tmatch …"
+			],
+			[
+				"se",
+				"selectform"
+			],
+			[
+				"rani",
+				"randIndx"
+			],
+			[
+				"ea",
+				"nearestToK"
+			],
+			[
+				"ne",
+				"nearestToK"
+			],
+			[
+				"echo",
+				"echo\techo \"…\""
+			],
+			[
+				"s",
+				"suz"
+			],
+			[
+				"whi",
+				"while\twhile …"
+			],
+			[
+				"mi",
+				"minItemIndex"
+			],
+			[
+				"arr",
+				"array_search"
+			],
+			[
+				"min",
+				"min()"
+			],
+			[
+				"arrs",
+				"array_search()"
+			],
+			[
+				"f",
+				"foo"
+			],
+			[
+				"mont",
+				"monthDays"
+			],
+			[
+				"print",
+				"print_r()"
+			],
+			[
+				"html",
+				"htmlspecialchars()"
+			],
+			[
+				"in",
+				"input"
+			],
+			[
+				"var",
+				"var_dump()"
+			],
+			[
+				"v",
+				"variable2"
+			],
+			[
+				"di",
+				"die()"
+			],
+			[
+				"whil",
+				"while\twhile …"
+			],
+			[
+				"bor",
+				"border-collapse"
+			],
+			[
+				"wi",
+				"width"
+			],
+			[
+				"bac",
+				"background-color"
+			],
+			[
+				"ba",
+				"background-color"
+			],
+			[
+				"background-c",
+				"background-color"
+			],
+			[
+				"nu",
+				"number"
+			],
+			[
+				"els",
+				"elseif\telseif …"
+			],
+			[
+				"el",
+				"else"
+			],
+			[
+				"num",
+				"num1"
+			],
+			[
+				"if",
+				"if?\t$… = ( … ) ? … : …"
+			],
+			[
+				"quh",
+				"qushimcha2"
+			],
+			[
+				"swi",
+				"switch\tswitch …"
+			],
+			[
+				"match",
+				"match\tmatch …"
+			],
+			[
+				"na",
+				"narx4"
+			],
+			[
+				"nar",
+				"narx2"
+			],
+			[
+				"isn",
+				"is_numeric()"
+			],
+			[
+				"op",
+				"operation"
+			],
+			[
+				"b",
+				"button"
+			],
+			[
+				"l",
+				"label"
+			],
+			[
+				"strl",
+				"strlen()"
+			],
+			[
+				"subs",
+				"substr"
+			],
+			[
+				"is_numerc",
+				"is_numeric()"
+			],
+			[
+				"htm",
+				"html\thtml"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "/C/OSPanel/domains/yii.loc/frontend/config/main.php",
+			"settings":
+			{
+				"buffer_size": 2403,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					1,
+					1,
+					"insert",
+					{
+						"characters": "D"
+					},
+					"AQAAAAAAAAAAAAAAAQAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					6,
+					1,
+					"toggle_comment",
+					{
+						"block": false
+					},
+					"AQAAAJUFAAAAAAAAmAUAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAswUAAAAAAACzBQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					7,
+					1,
+					"toggle_comment",
+					{
+						"block": false
+					},
+					"AQAAAJUFAAAAAAAAlQUAAAAAAAADAAAALy8g",
+					"AQAAAAAAAAABAAAAtgUAAAAAAAC2BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					8,
+					1,
+					"toggle_comment",
+					{
+						"block": false
+					},
+					"AQAAAJUFAAAAAAAAmAUAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAswUAAAAAAACzBQAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "/C/OSPanel/domains/yii.loc/frontend/views/layouts/main.php",
+			"settings":
+			{
+				"buffer_size": 3091,
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+			]
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/OSPanel/domains",
+		"/C/OSPanel/domains/yii.loc",
+		"/C/OSPanel/domains/yii.loc/common",
+		"/C/OSPanel/domains/yii.loc/common/config",
+		"/C/OSPanel/domains/yii.loc/common/widgets",
+		"/C/OSPanel/domains/yii.loc/frontend",
+		"/C/OSPanel/domains/yii.loc/frontend/assets",
+		"/C/OSPanel/domains/yii.loc/frontend/config",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers",
+		"/C/OSPanel/domains/yii.loc/frontend/models",
+		"/C/OSPanel/domains/yii.loc/frontend/views",
+		"/C/OSPanel/domains/yii.loc/frontend/views/layouts",
+		"/C/OSPanel/domains/yii.loc/frontend/views/orders",
+		"/C/OSPanel/domains/yii.loc/frontend/views/product",
+		"/C/OSPanel/domains/yii.loc/frontend/views/site",
+		"/C/OSPanel/domains/yii.loc/frontend/web"
+	],
+	"file_history":
+	[
+		"/C/OSPanel/domains/yii.loc/frontend/views/layouts/main.php",
+		"/C/OSPanel/domains/yii.loc/common/config/main-local.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/orders/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Orders.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Subjects.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/OrdersController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Person.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/PostController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/product/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/customers/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Customers.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/CustomersController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/CoursesController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/students/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/exercise/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/SubjectsController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Product.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/ProductController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/site/index.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/ExerciseController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/StudentsController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/models/Students.php",
+		"/C/OSPanel/domains/yii.loc/frontend/controllers/MyPageController.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/layouts/my_column_1.php",
+		"/C/OSPanel/domains/yii.loc/frontend/assets/AppAsset.php",
+		"/C/OSPanel/domains/yii.loc/frontend/views/site/about.php",
+		"/C/OSPanel/domains/yii2/frontend/views/site/index.sublime-workspace",
+		"/C/OSPanel/domains/yii2/frontend/views/site/login.php",
+		"/C/OSPanel/domains/phpdarslari/practice_PHP_OOP/category.php",
+		"/C/OSPanel/domains/phpdarslari/practice_PHP_OOP/autoload.php",
+		"/C/OSPanel/domains/phpdarslari/practice_PHP_OOP/connectdb.php",
+		"/C/OSPanel/domains/phpdarslari/practice_PHP_OOP/index.php",
+		"/C/OSPanel/domains/phpdarslari/practice_PHP_OOP/site.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L4/const",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L4/traits.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L3/e1.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/practice_index.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L3/write_log.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L3/interface_polymorphism.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L2/inheritance.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/homework/L2/inheritance/e.text",
+		"/C/OSPanel/domains/phpdarslari/OOP/homework/L2/constructor/e_text",
+		"/C/OSPanel/domains/phpdarslari/OOP/homework/L2/constructor/title",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/constructor_inheritance/e2.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/constructor_inheritance/e3.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L2/constructor.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L1/encapsulation.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L1/access_modifiers_encapsulation.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L1/class_properties_object.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/L1/mthod_this.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/abstract_class/e1.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/constructor_inheritance/e1.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/access_modifier/e3.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/access_modifier/e1_2.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/access_modifier/e2.php",
+		"/C/OSPanel/domains/phpdarslari/OOP/lesson/access_modifier/e1.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/hw01_edu_center/login.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/hw01_edu_center/continue_email.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/php_mysql_delete.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/register_page/login.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/pro1/index.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/pro1/talaba_edit.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/pro1/db.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/talaba_edit.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/pro1/dp.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/php_mysql_update.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_errorInfo.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_rowcount.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_fetchAll.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_fetch.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_bindValue.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/crud_select_bindparam.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/hw01_edu_center/attendance.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/hw01_edu_center/courses.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/home_work/hw01_edu_center/dbconnect.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/dbconnect.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/baz_mal_qush_insert_bindValue.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/bazaga_ulanish_pdo.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/baz_mal_qush_insert_bindparam.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/bazaga_malumot_qushish_insert.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/bazaga_malumot_qushish_insert_2.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/bazaga_ulanish_mysqli.php",
+		"/C/OSPanel/domains/phpdarslari/php_advanced/lesson/L1/php+mysql/bazaga_ulanish_dbo.php",
+		"/C/OSPanel/domains/phpdarslari/index.php",
+		"/C/OSPanel/domains/phpdarslari/sql/index.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/14___.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/13______.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/example.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/6.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/6_1.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/12____.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/11.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/2_masala.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/14.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/9.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/10.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/7.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/8.php",
+		"/C/OSPanel/domains/phpdarslari/learning/09_foreach.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/5_masala.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/3_1.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/4_masala.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/3_masala.php",
+		"/C/OSPanel/domains/phpdarslari/learning/09_2.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/13_multidimensional_massive/1_masala.php",
+		"/C/OSPanel/domains/phpdarslari/learning/09_Multidimensional_arrays.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/4.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/7.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/8.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/9.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/6__.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/5.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/bubleSort.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/selectionSort.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/exercise.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/23.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/21.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/19.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/22.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/20.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/2.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/12_array_functions/3.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/18_birinchiElementIndexi.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/10_for_loop/22.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/17_nearestToK.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/14_nButunSonBerilgan.php",
+		"/C/OSPanel/domains/phpdarslari/uy_ishi/11_array_massiv/8.php"
+	],
+	"find":
+	{
+		"height": 34.0
+	},
+	"find_in_files":
+	{
+		"height": 132.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"customers",
+			"']],\n",
+			"Orders",
+			"Inactived",
+			"productName",
+			"        $query->andFilterCompare('productName',$model->productName,\n            'like');\n",
+			"productName",
+			"            ",
+			"        ->",
+			"        Yii::$app->db\n        ->createCommand()\n        ->insert('students',['full_name' => 'Tank Emanuel', 'phone_number'=>'+99899 766 55 66', 'attending' => 2])\n        ->execute();\n",
+			"echo $formatter->asDate('2025-10-24','long');\necho '<br>';\n",
+			"24"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "/C/OSPanel/domains/yii.loc/frontend/config/main.php",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2403,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1462,
+								1462
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 827.333333333,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "/C/OSPanel/domains/yii.loc/frontend/views/layouts/main.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3091,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								2569,
+								2580
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1880.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 34.0
+	},
+	"input":
+	{
+		"height": 57.3333333333
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "myproject.sublime-project",
+	"replace":
+	{
+		"height": 64.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 340.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

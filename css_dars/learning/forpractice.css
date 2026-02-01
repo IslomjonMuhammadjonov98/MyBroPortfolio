@@ -1,0 +1,9 @@
+/* attribute yordamida still berish : */
+[attr_select]{
+    color: red;
+}
+
+/* universal still berish :  */
+*{
+    text-align: center;
+}

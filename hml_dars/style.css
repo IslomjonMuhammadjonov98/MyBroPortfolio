@@ -1,0 +1,89 @@
+p.itwas{
+    color: green;
+    font-size: medium;
+    font-weight: bold;
+}
+h1{
+    color: seagreen;
+}
+table{
+    width: 50%;
+    border-collapse: collapse;
+}
+thead{
+    text-align: left;
+}
+th{
+    border: 1px black solid;
+    padding: 5px;
+}
+td{
+    border: 1px black solid;
+    padding:  5px;
+}
+#idlar_h2_sarlavha{
+    color: rgb(148, 88, 14);
+    font-style: italic;
+}
+#barbara_had_been{
+    color: rgb(9, 130, 6);
+    text-align: center;
+}
+.itwasjusta{
+    color: rgb(215, 21, 44);
+}
+.itwasjusta_font{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    
+}
+#div1{
+    background-color: rgb(116, 96, 96);
+    margin-top: 50px;
+}
+.div2{
+    width: 50px;
+    height: 50px;
+}
+#theinsidewas{
+    color: red;
+    font-style: oblique;
+    text-decoration: underline;
+}
+.box{
+    background-color: blue;
+    font-size: 20px;
+    color: rgb(245, 245, 115);
+    text-align: center;
+}
+header{
+    height: 100px;
+    line-height: 100px;
+    
+}
+nav{
+    margin-top: 2px;
+    height: 100px;
+    line-height: 100px;
+}
+.section{
+    margin-top: 2px;
+    line-height: 500px;
+    float: left;
+}
+section{
+    width: 70%;
+    margin-right: 0.5%;
+}
+aside{
+    width: 29%;
+    margin-left: 0.5%;
+}
+footer{
+    height: 100px;
+    margin-top: 2px;
+    line-height: 100px;
+    width: 100%;
+    float: right;
+}

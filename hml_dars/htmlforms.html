@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms
+    </title>
+</head>
+<body>
+    <ul>
+        links :
+        <li><a href="https://www.youtube.com/watch?v=VRnb0W8F27Q&list=PLpDyZ4xZcDg_aAzP6pDD1PRsYCSdheveS&index=22" target="_blank">forms - 1</a></li>
+    </ul>
+    <form action="server.php"  method="get">
+        <label for="username">Username</label>
+        <input type="text" name="username" id="username">
+        <br><br>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password"> <br><br>  
+        <button type="submit">Login</button>
+        <br><br>
+        <label for="email">Emailingiz</label>
+        <input type="email" name="email" id="email">
+        <button type="submit">Login</button>
+        <br><br>
+        <label for="sana">Tugilgan sanangiz :</label>
+        <input type="date" name="birthdate" id="sana">
+        <button type="submit">Login</button>
+        <br><br>
+        <!-- CHECKBOX -->
+        <label for="talabam">Student</label>
+        <input type="checkbox" name="Studentcheck" id="talabam">
+        <button type="submit">submit    </button>
+        <br><br>
+        <!-- Radiobutton -->
+
+        <b>Jinsingiz :</b> <br>
+        <label for="erkak">Erkak</label>
+        <input type="radio" name="gender" id="erkak" value="male">
+        <br>
+        <label for="ayol">Ayol</label>
+        <input type="radio" name="gender" id="ayol" value="female">
+        <br><br>
+        <button type="submit">tasdiqlash</button>
+        <br><br>
+        <label for="passport">Passport</label>
+        <input type="file" name="userpassport" id="passport">
+        <br><br>
+
+        <!-- select (element)  va uning option attribute i -->
+
+         <label for="tajriba">Tajribangiz</label>
+         <select name="experience" id="tajriba">
+            <option value="0">Tajribam yo'q</option>
+            <option value="1">1 yildan kam</option>
+            <option value="2">1 yildan ko'p</option>
+         </select>
+         <br>
+         <button type="submit">Submit</button>
+         <br><br>
+
+         <!-- textarea -->
+
+        <label for="haqida">O'zingiz haqindizda</label>
+        <br>
+        <textarea name="yozing" id="haqida" rows="15" cols="40"></textarea>
+        <br>
+        <button type="submit">Kiritish</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>descendant and child selector</title>
+    <style>
+        /* descent selector : */
+        div p{
+            background-color: antiquewhite;
+            font-style: italic;
+        }
+        /* child selector */
+        div > p{
+            color: red;
+            text-align: center;
+        }
+        /* adjacent sibling selector */
+        div + p{
+            color: rgb(125, 15, 236);
+        }
+        div ~ p{
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>asdasd h1 1</h1>
+    <p> div tashqarisidagi shunchaki paragraph</p>
+    <div>
+        <p>div ichidagi p1 </p>
+        <p>div ichidagi p2</p>
+        <section>
+            <p>togridan togri div ichida emas section ichidagi paragraph</p>
+        </section>
+        <p>sectiondan keyingi div ichidagi p3</p>
+    </div>
+    <p>div dan keyingi p1</p>
+    <h1>div dan keyingi h1</h1>
+    <h2>div dan keyingi h2</h2>
+    <p>divdan keyingi p2</p>
+    <ol>
+        <li>olma</li>
+        <li>olma ma</li>
+        <li>anorrr</li>
+    </ol>
+    <p>divdan keuingi p3</p>
+</body>
+</html>
