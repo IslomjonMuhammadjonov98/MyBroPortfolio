@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Ismoil - Sport Master & Future Politician & Diplomat Portfolio">
+    <meta name="keywords" content="portfolio, diplomat, politician, sports, Uzbekistan">
+    <meta name="author" content="Muhammad Ismoil">
+    <title>Muhammad Ismoil - Portfolio</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon (optional) -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo">Ismoil Muhammad</a>
+            <ul class="nav-menu">
+                <li><a href="#home" data-i18n="nav.home">Bosh sahifa</a></li>
+                <li><a href="#about" data-i18n="nav.about">Men haqimda</a></li>
+                <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#activities" data-i18n="nav.activities">Faoliyatlar</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Bog'lanish</a></li>
+                
+                <!-- Language Switcher -->
+                <li class="language-switcher">
+                    <button class="lang-btn" id="currentLang">
+                        <span class="flag-icon">en</span>
+                        <span class="lang-text">EN</span>
+                        <span class="arrow">▼</span>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" data-lang="uz"><span class="flag-icon"></span> O'zbekcha</a></li>
+                        <li><a href="#" data-lang="en"><span class="flag-icon"></span> English</a></li>
+                        <li><a href="#" data-lang="ru"><span class="flag-icon"></span> Русский</a></li>
+                    </ul>
+                </li>
+                
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-fade-in" data-i18n="hero.greeting">Salom, men Mukhammad Ismoil</h1>
+            <p class="animate-fade-in-delay" data-i18n="hero.subtitle">Sport Ustasi &ndash; Kelajak Siyosatchi va Diplomat</p>
+            <a href="#portfolio" class="btn animate-fade-in-delay-2" data-i18n="hero.button">Ishlarimni ko'rish</a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about.title">Men haqimda</h2>
+                <p data-i18n="about.subtitle">Mening tajribam va ko'nikmalarim haqida batafsil</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="src/photo_2026-02-03_21-52-33.jpg" alt="Muhammad Ismoil" loading="lazy">
+                    <div class="about-badge">
+                        <span class="badge-number">4+</span>
+                        <span class="badge-text" data-i18n="about.experience">Yillik tajriba</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 data-i18n="about.heading">Qisqacha men haqimda</h3>
+                    <p data-i18n="about.born">2001 yilda Namangan viloyati Tўraqўrg'on tumanida tug'ilgan</p>
+                    
+                    <ul class="timeline-list">
+                        <li data-i18n="about.timeline.college">2019 yilda Tўraqўrg'on iqtisodiyot kollejini tamomlagan</li>
+                        <li data-i18n="about.timeline.olympic">2020 yilda Olimpiya kollejida o'qigan</li>
+                        <li data-i18n="about.timeline.military">2021-2023 yillarda Milliy gvardiya ESCO-1 da xizmat qilgan</li>
+                        <li data-i18n="about.timeline.uwed">2022 yildan boshlab JSTT (Jahon Iqtisodiyoti va Diplomatiya Universiteti) da tahsil olmoqda</li>
+                        <li data-i18n="about.timeline.uzlidep">2023 yildan beri O'zLiDeP Siyosiy Kengashi a'zosi</li>
+                        <li data-i18n="about.timeline.projects">2024 yilda 15 dan ortiq maqola va 3 ta loyihaning muallifi</li>
+                        <li data-i18n="about.timeline.parliament">2025 yildan beri Model BMT Yoshlar Parlamenti a'zosi</li>
+                    </ul>
+                
+                    <div class="skills">
+                        <h3 class="skills-title" data-i18n="about.languages">Til bilish darajasi</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4 data-i18n="about.lang.english">Ingliz tili</h4>
+                                <span>B2</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4 data-i18n="about.lang.arabic">Arab tili</h4>
+                                <span>B2</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4 data-i18n="about.lang.turkish">Turk tili</h4>
+                                <span>B1</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 62%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <h4 data-i18n="about.lang.korean">Koreys tili</h4>
+                                <span>A2</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="portfolio.title">Mening Portfolio</h2>
+                <p data-i18n="portfolio.subtitle">Oxirgi loyihalarim</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-page="pages/yosh-siyosatchilar-ligasi.html">
+                    <img src="src/photo_2026-02-03_22-15-19.jpg" alt="Young Politicians League" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.project1.title">Yosh Siyosatchilar Ligasi</h3>
+                        <p style="text-align: center; font-size: 18px;" data-i18n="portfolio.project1.desc">Munozara Loyihasi</p>
+                        <!-- <span class="portfolio-link" data-i18n="portfolio.viewProject">Loyihani ko'rish</span> -->
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-page="pages/bizning-loyiha.html">
+                    <img src="src/photo_2025-05-17_15-00-18.jpg" alt="Bizning Loyiha" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.project2.title">"Bizning loyiha"</h3>
+                        <p style="text-align: center; font-size: 18px;" data-i18n="portfolio.project2.desc">Ijtimoiy Tahliliy Loyiha</p>
+                        <!-- <span class="portfolio-link" data-i18n="portfolio.viewProject">Loyihani ko'rish</span> -->
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-page="pages/munozara-clubi.html">
+                    <img src="src/photo_5429454204428218575_c.jpg" alt="Yoshlar Minbari" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.project3.title">"Yoshlar Minbari"</h3>
+                        <p style="text-align: center; font-size: 18px;" data-i18n="portfolio.project3.desc">Yosh Siyosatchilar Klubi</p>
+                        <!-- <span class="portfolio-link" data-i18n="portfolio.viewProject">Loyihani ko'rish</span> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="activities.title">Faoliyatlar</h2>
+                <p data-i18n="activities.subtitle">Faoliyatlarimdan ba'zi lavhalar</p>
+            </div>
+            <div class="services-grid">
+
+                <!-- Activity 1 -->
+                <div class="service-card">
+                    <div class="carousel">
+                        <video src="src/video_2026-02-04_07-34-45.mp4" class="active" muted autoplay loop playsinline></video>
+                    </div>
+                    <p data-i18n="activities.activity1">Loyihani muhokama qilish</p>
+                </div>
+                
+                <!-- Activity 2 -->
+                <div class="service-card">
+                    <div class="carousel">
+                        <video src="src/video_2026-02-04_07-34-49.mp4" class="active" muted autoplay loop playsinline></video>
+                    </div>
+                    <p data-i18n="activities.activity2">Seminardan lavha</p>
+                </div>
+                
+                <!-- Activity 3 -->
+                <div class="service-card">
+                    <div class="carousel">
+                        <video src="src/video_2026-02-04_07-34-51.mp4" class="active" muted autoplay loop playsinline></video>
+                    </div>
+                    <p data-i18n="activities.activity3">Mashg'ulot vaqti 🥊</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="contact.title">Bog'lanish</h2>
+                <p data-i18n="contact.subtitle">Loyihalar va hamkorlik bo'yicha menga murojaat qiling</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.address">Manzil</h4>
+                            <p data-i18n="contact.addressText">Mirzo Ulug'bek ko'chasi, 55, Toshkent, O'zbekiston</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.phone">Telefon</h4>
+                            <p>+998 93 231 24 24</p>
+                            <p>+998 88 828 73 79</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact.email">Email</h4>
+                            <p>MuhammadjonovIsmoil99@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ismingiz" data-i18n-placeholder="contact.form.name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email manzilingiz" data-i18n-placeholder="contact.form.email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Mavzu" data-i18n-placeholder="contact.form.subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Xabaringiz" data-i18n-placeholder="contact.form.message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" data-i18n="contact.form.button">Xabar yuborish</button>
+                </form> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Muhammad Ismoil</h3>
+                    <p data-i18n="footer.subtitle">Sport Ustasi &ndash; Kelajak Siyosatchi va Diplomat</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=100081874983262" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://x.com/ismoilmuha19341" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/zdflawyer" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://t.me/mukhammadismoil01" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.91 3.79L20.3 20.84c-.25 1.21-.98 1.5-2 .94l-5.5-4.07-2.66 2.57c-.3.3-.55.56-1.1.56-.72 0-.6-.27-.84-.95L6.3 13.7l-5.45-1.7c-1.18-.35-1.19-1.16.26-1.75l21.26-8.2c.97-.43 1.9.24 1.53 1.73z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2026 Muhammad Ismoil. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Portfolio Modal -->
+    <div class="portfolio-modal" id="portfolioModal">
+        <div class="modal-content modal-large">
+            <span class="modal-close">&times;</span>
+            <iframe id="portfolioFrame" src="" frameborder="0" loading="lazy"></iframe>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
